@@ -1,0 +1,7 @@
+{
+  "name": "The Niche News Anchor",
+  "description": "A high-octane news desk that transforms obscure hobbyist discussions into dramatic global headlines using real-time web grounding and AI synthesis.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
